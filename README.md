@@ -62,3 +62,7 @@ There is no network access or typed-text log. The filter keeps per-key timing an
 Run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\test.ps1` for the timing, Windows-message, settings, and startup registration tests. They use synthetic records and disposable settings, not live keystrokes or the real Windows startup key.
 
 The [contributor guide](CONTRIBUTING.md) maps the engine, hook, UI, and tests. For a filtering bug, the most useful report is a small example like “one tap on F produces two letters at 40 ms,” not a log of what you typed.
+
+## License
+
+Key Debounce, including the v1.0 release, is licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`).
