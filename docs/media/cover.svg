@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 372" width="1200" height="372" role="img" aria-labelledby="title desc">
+  <title id="title">Key Debounce — One tap, not two.</title>
+  <desc id="desc">A yellow F key sits in front of two fading outlines of the same key, like the echoes of a single keystroke.</desc>
+  <defs>
+    <pattern id="paper" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#9ed0d2" opacity=".33"/></pattern>
+    <!-- All three caps use the same footprint. The lower lip and homing bar distinguish F from a letter tile. -->
+    <path id="base" d="M16 0H146Q156 0 160 11L176 116Q179 133 165 137H1Q-13 136-11 122L1 14Q3 0 16 0Z"/>
+    <path id="top" d="M21 3H141Q150 3 151 12L155 88Q156 99 145 100H13Q4 100 5 89L12 14Q13 3 21 3Z"/>
+    <path id="base-lip" d="M-11 120Q-11 131 2 131H163Q176 129 176 117L176 124Q176 138 162 140H3Q-11 140-11 128Z"/>
+    <g id="ghost" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+      <use xlink:href="#base"/><use xlink:href="#top"/>
+      <path d="M6 94L-9 122M153 92L173 123M69 86H89" stroke-linecap="round"/>
+      <path d="M63 64V25H95M63 43H88" stroke-width="4.5"/>
+    </g>
+  </defs>
+
+  <path fill="#153e52" d="M0 0h1200v372H0z"/>
+  <path fill="url(#paper)" d="M602 28h568v316H602z"/>
+
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Small pulse mark echoes the executable's tray icon. -->
+    <g transform="translate(58 39)">
+      <rect width="30" height="26" rx="5" fill="none" stroke="#b4dcdc" stroke-width="2"/>
+      <path d="M4 16h5l2-8h5l2 8h7" fill="none" stroke="#b4dcdc" stroke-width="2" stroke-linejoin="round"/>
+      <text x="44" y="21" fill="#d5eded" font-size="22" font-weight="600">Key Debounce</text>
+    </g>
+    <g fill="#f5faf6" font-weight="700" font-size="100" letter-spacing="-5.5">
+      <text x="53" y="176">One tap,</text>
+      <text x="53" y="265">not two.</text>
+    </g>
+    <text x="59" y="322" fill="#c1dcdf" font-size="24">A keyboard chatter filter for Windows.</text>
+  </g>
+
+  <g id="echoes" transform="matrix(1.12,-.24,.29,1.03,642,142)">
+    <use xlink:href="#ghost" color="#517f8e"/>
+  </g>
+  <g transform="matrix(1.12,-.24,.29,1.03,765,142)">
+    <use xlink:href="#ghost" color="#93bdc4"/>
+  </g>
+  <g id="key" transform="matrix(1.12,-.24,.29,1.03,888,142)">
+    <use xlink:href="#base" transform="translate(6 13)" fill="#103143"/>
+    <use xlink:href="#base" fill="#c39b54" stroke="#edcf8b" stroke-width="2"/>
+    <path d="M151 12L160 13L176 116Q179 130 166 135L151 97Q155 94 155 86Z" fill="#ab8648"/>
+    <use xlink:href="#base-lip" fill="#9a783e"/>
+    <use xlink:href="#top" fill="#ffe19a" stroke="#fff0c5" stroke-width="2.4"/>
+    <path d="M65 68V28H99M65 46H91" fill="none" stroke="#244452" stroke-width="9.5"/>
+    <path d="M69 85H91" fill="none" stroke="#c4a564" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M69 83H91" fill="none" stroke="#ffebb5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

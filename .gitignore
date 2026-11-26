@@ -1,0 +1,13 @@
+# Standalone executable and test products; publish builds as artifacts, not source.
+/KeyDebounce.exe
+/tests/artifacts/
+/bin/
+/obj/
+*.pdb
+
+# Local editor and Windows state.
+.vs/
+*.suo
+*.user
+Thumbs.db
+Desktop.ini

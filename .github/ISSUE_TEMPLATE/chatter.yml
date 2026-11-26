@@ -1,0 +1,28 @@
+name: Report a Key Debounce bug
+description: Describe a repeatable problem with filtering or app behavior.
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Use a made-up example in the Typing test box. Do not include typing history, keystroke logs, personal file paths, or private text.
+  - type: input
+    id: setup
+    attributes:
+      label: Test setup
+      description: Give your Windows version and cutoff in milliseconds. Include the app version or revision if known.
+      placeholder: Windows 11, 40 ms
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Give the shortest steps. For filtering issues, describe the gesture (single tap, double tap, or hold) and whether pausing changes the result.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+      placeholder: I expected one character from a single tap, but sometimes got two.
+    validations:
+      required: true
